@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import teamImg from "@/assets/img/security_team.jpg";
-import { AboutSplit, Credentials, StatsBand, Training, Values } from "@/components/site/Sections";
+import { AboutSplit, Training, Values } from "@/components/site/Sections";
 import { PageHero } from "@/components/site/ui";
 import { seo } from "@/lib/seo";
 
@@ -10,10 +10,8 @@ export const Route = createFileRoute("/about")({
     <>
       <PageHero eyebrow="About Us" title="A Trusted Partner in Safety & Service Excellence" intro="Professionally managed. Disciplined in operation. Focused on the satisfaction of every client." image={teamImg} />
       <AboutSplit full />
-      <StatsBand />
       <Values />
       <Training />
-      <Credentials />
     </>
   ),
 });

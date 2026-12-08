@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, Check, MessageCircle } from "lucide-react";
-import { EnquiryBlock, ServiceCard } from "@/components/site/Sections";
+import { ConsultationCTA, ServiceCard } from "@/components/site/Sections";
 import { PageHero, Reveal, btnGold } from "@/components/site/ui";
 import { services, waHref } from "@/data/site";
 import { seo } from "@/lib/seo";
@@ -58,7 +58,7 @@ function ServicePage() {
           <div className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2">{services.filter((x) => x.slug !== s.slug).map((x, i) => <ServiceCard key={x.slug} s={x} index={i} />)}</div>
         </div>
       </section>
-      <EnquiryBlock />
+      <ConsultationCTA />
     </>
   );
 }

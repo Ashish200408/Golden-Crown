@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { company, mailHref, navLinks, services, telHref, waHref } from "@/data/site";
-import { CrownGlyph } from "./ui";
 
 export function Footer() {
   return (
@@ -10,11 +9,11 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <div className="flex w-fit flex-col items-center text-center">
-            <span aria-hidden="true" className="grid h-20 w-20 place-items-center rounded-sm border border-gold/50 text-gold">
-              <CrownGlyph className="h-14 w-14" />
-            </span>
-            <span className="mt-3 font-display text-xl font-semibold text-champagne">Golden Crown</span>
-            <span className="text-[0.6rem] tracking-[0.28em] text-ivory/80 uppercase">Security Services</span>
+            <img
+              src="/images/golden-crown-logo.png"
+              alt="Golden Crown Security Services"
+              className="h-36 w-40 object-contain"
+            />
           </div>
           <p className="mt-5 text-sm leading-relaxed">
             A professionally managed security and facility-services provider serving industrial, commercial, residential and renewable-energy sites across {company.states}.
@@ -31,7 +30,7 @@ export function Footer() {
         <div>
           <h3 className="eyebrow">Quick Links</h3>
           <ul className="mt-5 space-y-2.5 text-sm">
-            {navLinks.map((l) => <li key={l.to}><Link to={l.to} className="transition hover:text-champagne">{l.label}</Link></li>)}
+            {navLinks.map((l) => <li key={l.label}><Link to={l.to} {...("hash" in l ? { hash: l.hash } : {})} className="transition hover:text-champagne">{l.label}</Link></li>)}
           </ul>
         </div>
         <div>

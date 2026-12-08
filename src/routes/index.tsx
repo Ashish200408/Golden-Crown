@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { AboutSplit, Credentials, CareersTeaser, EnquiryBlock, Hero, IndustriesGrid, ProcessTimeline, ServicesGrid, StatsBand, Training, Values, WhyGrid } from "@/components/site/Sections";
+import { AboutSplit, Credentials, CareersTeaser, ConsultationCTA, Hero, IndustriesGrid, ProcessTimeline, ServicesGrid, StatsBand, Training, Values, WhyGrid } from "@/components/site/Sections";
+import { InAction } from "@/components/site/InAction";
 import { seo } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -13,6 +14,7 @@ function Index() {
       <Hero />
       <AboutSplit />
       <ServicesGrid />
+      <InAction />
       <IndustriesGrid />
       <WhyGrid />
       <ProcessTimeline />
@@ -21,7 +23,7 @@ function Index() {
       <Values />
       <Credentials />
       <CareersTeaser />
-      <EnquiryBlock />
+      <ConsultationCTA />
     </>
   );
 }

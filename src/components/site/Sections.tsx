@@ -168,7 +168,6 @@ export function WhyGrid() {
     <section className="relative overflow-hidden bg-forest-gradient py-24 sm:py-32">
       <CrownGlyph className="pointer-events-none absolute -top-10 -right-20 h-96 w-96 text-gold/5" />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
-        <SectionHeading light eyebrow="Why Choose Golden Crown" title="Built on Trust. Driven by Responsibility." />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {advantages.map((a, i) => {
             const Icon = advIcons[i] ?? ShieldCheck;
@@ -328,6 +327,22 @@ export function EnquiryBlock() {
           <ContactList />
         </div>
         <Reveal><EnquiryForm /></Reveal>
+      </div>
+    </section>
+  );
+}
+
+export function ConsultationCTA() {
+  return (
+    <section className="bg-secondary py-24 sm:py-32">
+      <div className="mx-auto max-w-3xl px-6 lg:px-8 text-center">
+        <SectionHeading eyebrow="Get Started" title="Have a Security Requirement?" />
+        <p className="mt-5 text-base leading-relaxed sm:text-lg">
+          Let's discuss your requirements and find the right security solution for your organization.
+        </p>
+        <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+          <GoldLink to="/contact">REQUEST A CONSULTATION <ArrowRight className="h-4 w-4" /></GoldLink>
+        </div>
       </div>
     </section>
   );

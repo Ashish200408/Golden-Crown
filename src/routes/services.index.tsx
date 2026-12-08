@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import img from "@/assets/img/service_security.jpg";
-import { EnquiryBlock, ProcessTimeline, ServiceCard } from "@/components/site/Sections";
+import { ConsultationCTA, ProcessTimeline, ServiceCard } from "@/components/site/Sections";
 import { PageHero } from "@/components/site/ui";
 import { services } from "@/data/site";
 import { seo } from "@/lib/seo";
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/services/")({
         <div className="mx-auto grid max-w-7xl gap-8 px-6 md:grid-cols-3 lg:px-8">{services.map((s, i) => <ServiceCard key={s.slug} s={s} index={i} />)}</div>
       </section>
       <ProcessTimeline />
-      <EnquiryBlock />
+      <ConsultationCTA />
     </>
   ),
 });
