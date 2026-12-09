@@ -6,7 +6,7 @@ export default defineConfig({
   // Use Vercel for self-hosted production deployments.
   // Lovable builds retain their own preset configuration.
   nitro: {
-    preset: "vercel",
+    preset: "node_server",
   },
 
   tanstackStart: {
